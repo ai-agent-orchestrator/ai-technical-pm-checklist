@@ -336,6 +336,10 @@ Policy / Read Model / Code mapping
 
 Based on this foundation, the final project can later expand into Python, RAG, Vector DB, LangChain / LangGraph, NeMo actions, and medical / legal AI security.
 
+## Feedback Loop
+
+How this checklist and the portfolio improve through repeated feedback (V1 → V2 → V3), merged from the former `ontology-feedback-loop` repository: [docs/ONTOLOGY_FEEDBACK_LOOP.md](docs/ONTOLOGY_FEEDBACK_LOOP.md)
+
 ## Documents
 
 - [AI Technical PM Operating Principles English](AI_TECHNICAL_PM_OPERATING_PRINCIPLES.md)
@@ -343,3 +347,4 @@ Based on this foundation, the final project can later expand into Python, RAG, V
 - [Problem-Solving Ontology English Version](docs/PROBLEM_SOLVING_ONTOLOGY_EN.md)
 - [현실 문제 해결 온톨로지](docs/PROBLEM_SOLVING_ONTOLOGY.md)
 - [선택형 Legal Intake와 미니 법률 온톨로지](docs/SELECTIVE_LEGAL_INTAKE_MINI_ONTOLOGY.md)
+- [Ontology Feedback Loop](docs/ONTOLOGY_FEEDBACK_LOOP.md)
