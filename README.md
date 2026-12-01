@@ -1,3 +1,15 @@
+# Ground Rule Evolution
+
+<p align="center">
+  <a href="docs/presentations/Ground_Rule_Evolution_KO.pptx?raw=true">
+    <img src="docs/presentations/Ground_Rule_Evolution_cover.png" alt="Ground Rule Evolution — 다크 모드 한국어 상세 슬라이드 14장" width="100%">
+  </a>
+</p>
+
+**[다크 모드 PPT 다운로드 — 14장](docs/presentations/Ground_Rule_Evolution_KO.pptx?raw=true)**
+
+---
+
 # Who Am I
 
 ```text
