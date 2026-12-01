@@ -1,14 +1,93 @@
 # Ground Rule Evolution
 
+[PPT 전체 다운로드 — 14장](docs/presentations/Ground_Rule_Evolution_KO.pptx?raw=true)
+
 <p align="center">
-  <a href="docs/presentations/Ground_Rule_Evolution_KO.pptx?raw=true">
-    <img src="docs/presentations/Ground_Rule_Evolution_cover.png" alt="Ground Rule Evolution — 다크 모드 한국어 상세 슬라이드 14장" width="100%">
+  <a href="docs/presentations/slides/slide-01.png">
+    <img src="docs/presentations/slides/slide-01.png" alt="1. Ground Rule Evolution" width="100%">
   </a>
 </p>
 
-**[다크 모드 PPT 다운로드 — 14장](docs/presentations/Ground_Rule_Evolution_KO.pptx?raw=true)**
+<p align="center">
+  <a href="docs/presentations/slides/slide-02.png">
+    <img src="docs/presentations/slides/slide-02.png" alt="2. 이전 원칙의 기반과 이번 확장" width="100%">
+  </a>
+</p>
 
----
+<p align="center">
+  <a href="docs/presentations/slides/slide-03.png">
+    <img src="docs/presentations/slides/slide-03.png" alt="3. 기능에서 개발 시스템으로의 관점 변화" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="docs/presentations/slides/slide-04.png">
+    <img src="docs/presentations/slides/slide-04.png" alt="4. 기존 원칙 1~5의 계승과 확장" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="docs/presentations/slides/slide-05.png">
+    <img src="docs/presentations/slides/slide-05.png" alt="5. 기존 원칙 6~10의 계승과 확장" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="docs/presentations/slides/slide-06.png">
+    <img src="docs/presentations/slides/slide-06.png" alt="6. 나만의 Loop + Graph" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="docs/presentations/slides/slide-07.png">
+    <img src="docs/presentations/slides/slide-07.png" alt="7. 바깥 Loop와 안쪽 Graph" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="docs/presentations/slides/slide-08.png">
+    <img src="docs/presentations/slides/slide-08.png" alt="8. 모듈 검증과 전체 시스템 검증" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="docs/presentations/slides/slide-09.png">
+    <img src="docs/presentations/slides/slide-09.png" alt="9. Claude 안에 구성할 실행 체계" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="docs/presentations/slides/slide-10.png">
+    <img src="docs/presentations/slides/slide-10.png" alt="10. 중단과 복구를 검증하는 구축 순서" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="docs/presentations/slides/slide-11.png">
+    <img src="docs/presentations/slides/slide-11.png" alt="11. 다음 Cycle에 남는 검증된 개선" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="docs/presentations/slides/slide-12.png">
+    <img src="docs/presentations/slides/slide-12.png" alt="12. Git 중심의 결과와 근거 관리" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="docs/presentations/slides/slide-13.png">
+    <img src="docs/presentations/slides/slide-13.png" alt="13. Final Project 최소 요구사항" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="docs/presentations/slides/slide-14.png">
+    <img src="docs/presentations/slides/slide-14.png" alt="14. 개발 시스템 자체를 개선하는 원칙" width="100%">
+  </a>
+</p>
+
+<details>
+<summary>기존 원칙과 상세 텍스트 보기</summary>
 
 # Who Am I
 
@@ -360,3 +439,5 @@ How this checklist and the portfolio improve through repeated feedback (V1 → V
 - [현실 문제 해결 온톨로지](docs/PROBLEM_SOLVING_ONTOLOGY.md)
 - [선택형 Legal Intake와 미니 법률 온톨로지](docs/SELECTIVE_LEGAL_INTAKE_MINI_ONTOLOGY.md)
 - [Ontology Feedback Loop](docs/ONTOLOGY_FEEDBACK_LOOP.md)
+
+</details>
