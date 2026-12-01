@@ -2,11 +2,15 @@
 
 [PPT 전체 다운로드 — 14장](docs/presentations/Ground_Rule_Evolution_KO.pptx?raw=true)
 
+## 01. Ground Rule Evolution
+
 <p align="center">
   <a href="docs/presentations/slides/slide-01.png">
     <img src="docs/presentations/slides/slide-01.png" alt="1. Ground Rule Evolution" width="100%">
   </a>
 </p>
+
+## 02. AI Technical PM Operating Principles
 
 <p align="center">
   <a href="docs/presentations/slides/slide-02.png">
@@ -14,11 +18,21 @@
   </a>
 </p>
 
+## 03. Market-Driven Positioning
+
 <p align="center">
   <a href="docs/presentations/slides/slide-03.png">
     <img src="docs/presentations/slides/slide-03.png" alt="3. 기능에서 개발 시스템으로의 관점 변화" width="100%">
   </a>
 </p>
+
+## 04. Operating Principles 1–5
+
+1. Technical PM Positioning
+2. Market-Driven Positioning
+3. AI-era Development Method
+4. Flexible Early, Strict Late
+5. Development Weight Balance
 
 <p align="center">
   <a href="docs/presentations/slides/slide-04.png">
@@ -26,11 +40,21 @@
   </a>
 </p>
 
+## 05. Operating Principles 6–10
+
+6. Top / Middle / Bottom Understanding Rule
+7. Event-to-Code Mapping Rule
+8. Module Completion Rule
+9. Error Stop Flow Rule
+10. Final Project Build-Up Rule
+
 <p align="center">
   <a href="docs/presentations/slides/slide-05.png">
     <img src="docs/presentations/slides/slide-05.png" alt="5. 기존 원칙 6~10의 계승과 확장" width="100%">
   </a>
 </p>
+
+## 06. Your Own Loop + Graph
 
 <p align="center">
   <a href="docs/presentations/slides/slide-06.png">
@@ -38,11 +62,15 @@
   </a>
 </p>
 
+## 07. An Outer Loop, an Inner Graph
+
 <p align="center">
   <a href="docs/presentations/slides/slide-07.png">
     <img src="docs/presentations/slides/slide-07.png" alt="7. 바깥 Loop와 안쪽 Graph" width="100%">
   </a>
 </p>
+
+## 08. Module Completion Rule
 
 <p align="center">
   <a href="docs/presentations/slides/slide-08.png">
@@ -50,11 +78,15 @@
   </a>
 </p>
 
+## 09. AI-era Development Method
+
 <p align="center">
   <a href="docs/presentations/slides/slide-09.png">
     <img src="docs/presentations/slides/slide-09.png" alt="9. Claude 안에 구성할 실행 체계" width="100%">
   </a>
 </p>
+
+## 10. Error Stop Flow Rule
 
 <p align="center">
   <a href="docs/presentations/slides/slide-10.png">
@@ -62,11 +94,15 @@
   </a>
 </p>
 
+## 11. Ontology Feedback Loop
+
 <p align="center">
   <a href="docs/presentations/slides/slide-11.png">
     <img src="docs/presentations/slides/slide-11.png" alt="11. 다음 Cycle에 남는 검증된 개선" width="100%">
   </a>
 </p>
+
+## 12. Portfolio Feedback Loop
 
 <p align="center">
   <a href="docs/presentations/slides/slide-12.png">
@@ -74,11 +110,15 @@
   </a>
 </p>
 
+## 13. Final Project Build-Up Rule
+
 <p align="center">
   <a href="docs/presentations/slides/slide-13.png">
     <img src="docs/presentations/slides/slide-13.png" alt="13. Final Project 최소 요구사항" width="100%">
   </a>
 </p>
+
+## 14. Compounding Loop + Graph
 
 <p align="center">
   <a href="docs/presentations/slides/slide-14.png">
