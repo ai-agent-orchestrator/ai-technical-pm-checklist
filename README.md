@@ -1,133 +1,95 @@
-# Ground Rule Evolution
+# AI Technical PM Operating Principles
 
-[PPT 전체 다운로드 — 14장](docs/presentations/Ground_Rule_Evolution_KO.pptx?raw=true)
-
-## 01. Ground Rule Evolution
+[PPT 전체 다운로드 — 목록 1장 + 원칙별 상세 10장](docs/presentations/AI_Technical_PM_Operating_Principles_Dark_KO_EN.pptx?raw=true)
 
 <p align="center">
-  <a href="docs/presentations/slides/slide-01.png">
-    <img src="docs/presentations/slides/slide-01.png" alt="1. Ground Rule Evolution" width="100%">
+  <a href="docs/presentations/operating-principles/overview.png">
+    <img src="docs/presentations/operating-principles/overview.png" alt="10 Operating Rules — 원래 영문 제목과 번호 목록" width="100%">
   </a>
 </p>
 
-## 02. AI Technical PM Operating Principles
+## 01. Technical PM Positioning
 
 <p align="center">
-  <a href="docs/presentations/slides/slide-02.png">
-    <img src="docs/presentations/slides/slide-02.png" alt="2. 이전 원칙의 기반과 이번 확장" width="100%">
+  <a href="docs/presentations/operating-principles/rule-01.png">
+    <img src="docs/presentations/operating-principles/rule-01.png" alt="01. Technical PM Positioning — 원문 핵심 내용" width="100%">
   </a>
 </p>
 
-## 03. Market-Driven Positioning
+## 02. Market-Driven Positioning
 
 <p align="center">
-  <a href="docs/presentations/slides/slide-03.png">
-    <img src="docs/presentations/slides/slide-03.png" alt="3. 기능에서 개발 시스템으로의 관점 변화" width="100%">
+  <a href="docs/presentations/operating-principles/rule-02.png">
+    <img src="docs/presentations/operating-principles/rule-02.png" alt="02. Market-Driven Positioning — 원문 핵심 내용" width="100%">
   </a>
 </p>
 
-## 04. Operating Principles 1–5
-
-1. Technical PM Positioning
-2. Market-Driven Positioning
-3. AI-era Development Method
-4. Flexible Early, Strict Late
-5. Development Weight Balance
+## 03. AI-era Development Method
 
 <p align="center">
-  <a href="docs/presentations/slides/slide-04.png">
-    <img src="docs/presentations/slides/slide-04.png" alt="4. 기존 원칙 1~5의 계승과 확장" width="100%">
+  <a href="docs/presentations/operating-principles/rule-03.png">
+    <img src="docs/presentations/operating-principles/rule-03.png" alt="03. AI-era Development Method — 원문 핵심 내용" width="100%">
   </a>
 </p>
 
-## 05. Operating Principles 6–10
-
-6. Top / Middle / Bottom Understanding Rule
-7. Event-to-Code Mapping Rule
-8. Module Completion Rule
-9. Error Stop Flow Rule
-10. Final Project Build-Up Rule
+## 04. Flexible Early, Strict Late
 
 <p align="center">
-  <a href="docs/presentations/slides/slide-05.png">
-    <img src="docs/presentations/slides/slide-05.png" alt="5. 기존 원칙 6~10의 계승과 확장" width="100%">
+  <a href="docs/presentations/operating-principles/rule-04.png">
+    <img src="docs/presentations/operating-principles/rule-04.png" alt="04. Flexible Early, Strict Late — 원문 핵심 내용" width="100%">
   </a>
 </p>
 
-## 06. Your Own Loop + Graph
+## 05. Development Weight Balance
 
 <p align="center">
-  <a href="docs/presentations/slides/slide-06.png">
-    <img src="docs/presentations/slides/slide-06.png" alt="6. 나만의 Loop + Graph" width="100%">
+  <a href="docs/presentations/operating-principles/rule-05.png">
+    <img src="docs/presentations/operating-principles/rule-05.png" alt="05. Development Weight Balance — 원문 핵심 내용" width="100%">
   </a>
 </p>
 
-## 07. An Outer Loop, an Inner Graph
+## 06. Top / Middle / Bottom Understanding Rule
 
 <p align="center">
-  <a href="docs/presentations/slides/slide-07.png">
-    <img src="docs/presentations/slides/slide-07.png" alt="7. 바깥 Loop와 안쪽 Graph" width="100%">
+  <a href="docs/presentations/operating-principles/rule-06.png">
+    <img src="docs/presentations/operating-principles/rule-06.png" alt="06. Top / Middle / Bottom Understanding Rule — 원문 핵심 내용" width="100%">
+  </a>
+</p>
+
+## 07. Event-to-Code Mapping Rule
+
+<p align="center">
+  <a href="docs/presentations/operating-principles/rule-07.png">
+    <img src="docs/presentations/operating-principles/rule-07.png" alt="07. Event-to-Code Mapping Rule — 원문 핵심 내용" width="100%">
   </a>
 </p>
 
 ## 08. Module Completion Rule
 
 <p align="center">
-  <a href="docs/presentations/slides/slide-08.png">
-    <img src="docs/presentations/slides/slide-08.png" alt="8. 모듈 검증과 전체 시스템 검증" width="100%">
+  <a href="docs/presentations/operating-principles/rule-08.png">
+    <img src="docs/presentations/operating-principles/rule-08.png" alt="08. Module Completion Rule — 원문 핵심 내용" width="100%">
   </a>
 </p>
 
-## 09. AI-era Development Method
+## 09. Error Stop Flow Rule
 
 <p align="center">
-  <a href="docs/presentations/slides/slide-09.png">
-    <img src="docs/presentations/slides/slide-09.png" alt="9. Claude 안에 구성할 실행 체계" width="100%">
+  <a href="docs/presentations/operating-principles/rule-09.png">
+    <img src="docs/presentations/operating-principles/rule-09.png" alt="09. Error Stop Flow Rule — 원문 핵심 내용" width="100%">
   </a>
 </p>
 
-## 10. Error Stop Flow Rule
+## 10. Final Project Build-Up Rule
 
 <p align="center">
-  <a href="docs/presentations/slides/slide-10.png">
-    <img src="docs/presentations/slides/slide-10.png" alt="10. 중단과 복구를 검증하는 구축 순서" width="100%">
-  </a>
-</p>
-
-## 11. Ontology Feedback Loop
-
-<p align="center">
-  <a href="docs/presentations/slides/slide-11.png">
-    <img src="docs/presentations/slides/slide-11.png" alt="11. 다음 Cycle에 남는 검증된 개선" width="100%">
-  </a>
-</p>
-
-## 12. Portfolio Feedback Loop
-
-<p align="center">
-  <a href="docs/presentations/slides/slide-12.png">
-    <img src="docs/presentations/slides/slide-12.png" alt="12. Git 중심의 결과와 근거 관리" width="100%">
-  </a>
-</p>
-
-## 13. Final Project Build-Up Rule
-
-<p align="center">
-  <a href="docs/presentations/slides/slide-13.png">
-    <img src="docs/presentations/slides/slide-13.png" alt="13. Final Project 최소 요구사항" width="100%">
-  </a>
-</p>
-
-## 14. Compounding Loop + Graph
-
-<p align="center">
-  <a href="docs/presentations/slides/slide-14.png">
-    <img src="docs/presentations/slides/slide-14.png" alt="14. 개발 시스템 자체를 개선하는 원칙" width="100%">
+  <a href="docs/presentations/operating-principles/rule-10.png">
+    <img src="docs/presentations/operating-principles/rule-10.png" alt="10. Final Project Build-Up Rule — 원문 핵심 내용" width="100%">
   </a>
 </p>
 
 <details>
-<summary>기존 원칙과 상세 텍스트 보기</summary>
+<summary>기존 원문과 상세 텍스트 보기</summary>
 
 # Who Am I
 
@@ -479,5 +441,12 @@ How this checklist and the portfolio improve through repeated feedback (V1 → V
 - [현실 문제 해결 온톨로지](docs/PROBLEM_SOLVING_ONTOLOGY.md)
 - [선택형 Legal Intake와 미니 법률 온톨로지](docs/SELECTIVE_LEGAL_INTAKE_MINI_ONTOLOGY.md)
 - [Ontology Feedback Loop](docs/ONTOLOGY_FEEDBACK_LOOP.md)
+
+</details>
+
+<details>
+<summary>Evolution 참고 PPT</summary>
+
+[Ground Rule Evolution — 14장](docs/presentations/Ground_Rule_Evolution_KO.pptx?raw=true)
 
 </details>
