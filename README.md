@@ -1,5 +1,13 @@
 # AI Technical PM Operating Principles
 
+## 운영 원칙을 적용한 프로젝트 결과물
+
+**[Security-Aware Legal AI Intake System](https://github.com/ai-agent-orchestrator/legal-ai-intake-system)**은 이 저장소의 **AI Technical PM Operating Principles 10가지 운영 원칙을 적용해 개발한 프로젝트 결과물**입니다.
+
+법률 상담 접수 과정의 시장 문제와 사용자 흐름을 출발점으로, 기술 구조·AI 보안·비용 통제·운영 관측·검증·리팩토링·문서화를 연결했습니다. 아래 운영 원칙이 실제 서비스 설계와 개발 산출물로 이어진 사례는 [프로젝트 README](https://github.com/ai-agent-orchestrator/legal-ai-intake-system#readme)에서 확인할 수 있습니다.
+
+---
+
 [PPT 전체 다운로드 — 목록 1장 + 원칙별 상세 10장](docs/presentations/AI_Technical_PM_Operating_Principles_Dark_KO_EN.pptx?raw=true)
 
 <p align="center">
