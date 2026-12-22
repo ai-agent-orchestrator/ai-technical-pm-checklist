@@ -12,7 +12,7 @@ The project is intended to demonstrate the following capabilities.
 | --- |
 | **Discovering hidden market needs and opportunities**<br>The project identifies information cost, search cost, and consultation conversion loss in the legal intake process, and defines them as an AI service opportunity. |
 | **Implementing a Spring Boot-based AI service**<br>The project implements a Legal Intake Form-based AI chatbot and Search Routing flow through a Spring Boot server, JPA database, React screen, and LLM API integration. |
-| **Designing and building AI security and cost control**<br>The project focuses on AI security and cost control, which will become increasingly important in the AI market. It aims to implement a 6-layer AI security structure and a 6-layer cost control structure. |
+| **Designing and building AI security and cost control**<br>The project focuses on AI security and cost control, which will become increasingly important in the AI market. It aims to implement basic AI security filtering and cost limits. |
 | **Designing operational metrics and dashboards**<br>The project uses operational metrics and dashboards to improve operator convenience, service observability, and marketing decision-making. |
 | **Verifying and refactoring through Postman**<br>The project verifies normal flows, failure flows, and blocking flows through Postman experiments, then uses feedback to refactor the system. |
 | **Building AI-era project artifacts**<br>The project creates explainable artifacts for the server structure and operational flow, showing technical PM-level design capability. |
